@@ -1,0 +1,14 @@
+def check_access(age):
+    if 0 < age < 18:
+        return "Доступ запрещен"
+    elif 18 <= age <= 65:
+        return "Доступ разрешен"
+    elif age > 65:
+        return "Уже поздно для этого"
+    else:
+        return "Ошибка: некорректный возраст"
+
+ages_to_test = [15, 18, 25, 65, 70, 0, -5]
+for single_age in ages_to_test:
+    result = check_access(single_age)
+    print(f"Возраст {single_age}: {result}")

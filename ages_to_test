@@ -1,0 +1,10 @@
+ages_to_test = [15, 18, 25, 65, 70, 0, -5]
+for age in ages_to_test:
+    if 0 < age < 18:
+        print(f"Возраст {age}: Доступ запрещен")
+    elif 18 <= age <= 65:
+        print(f"Возраст {age}: Доступ разрешен")
+    elif age > 65:
+        print(f"Возраст {age}: Уже поздно для этого")
+    else:
+        print(f"Возраст {age}: Ошибка: некорректный возраст")
